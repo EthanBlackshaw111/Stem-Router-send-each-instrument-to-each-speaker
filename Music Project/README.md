@@ -21,13 +21,14 @@ Split a song into instruments, then choose which of your speakers plays each one
   track and have different latencies. Use the Delay column to compensate, and press
   Stop/Play to re-align.
 
+## Why
 
+I was thinking about how MIDI files work, where every instrument has its own
+track, and wondered what it would be like if each speaker in a room played
+just one instrument. Stem Router does this: it splits a song into instruments
+using AI, then lets you assign each one to specific speakers.
 
+It could be useful for audiophiles, or for larger events where you want
+instruments to come from particular places to emphasise their role in a song.
 
-I made this app just as a little experiment,
-I thought about how Midi files work and imagined if in certain setups could specific speakers perform a specific instruments task, so this program splices the audio tracks using AI and enables specific speakers to only play one instrument! It works as expected and as imagined.
-This could be useful for audiophiles or large events where specific instruments can be routed to specific speakers to emphasize their role in songs.
-
-
-
- Claude was used to make it.
+This is an experimental project. It was built with the help of Claude.
